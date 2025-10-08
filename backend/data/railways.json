@@ -1,0 +1,162 @@
+{
+  "sindhudurg-fort": {
+    "name": "Kudal Railway Station",
+    "distance": "32 km",
+    "travel_time": "45 minutes",
+    "description": "Major station on Konkan Railway line with good connectivity to Mumbai, Goa, and other major cities",
+    "trains": ["Jan Shatabdi", "Konkan Kanya Express", "Mandovi Express"],
+    "station_code": "KUDL"
+  },
+  "tarkarli-beach": {
+    "name": "Kudal Railway Station",
+    "distance": "28 km",
+    "travel_time": "40 minutes",
+    "description": "Well-connected station with regular trains from Mumbai, Pune, and Goa",
+    "trains": ["Jan Shatabdi", "Konkan Kanya Express"],
+    "station_code": "KUDL"
+  },
+  "malvan-beach": {
+    "name": "Kudal Railway Station",
+    "distance": "30 km",
+    "travel_time": "45 minutes",
+    "description": "Nearest major railway station with good frequency of trains",
+    "trains": ["Jan Shatabdi", "Konkan Kanya Express"],
+    "station_code": "KUDL"
+  },
+  "karli-backwaters": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "25 km",
+    "travel_time": "35 minutes",
+    "description": "Convenient station for accessing backwaters and nearby beaches",
+    "trains": ["Jan Shatabdi", "Mandovi Express"],
+    "station_code": "SWV"
+  },
+  "amboli-ghat": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "30-40 km",
+    "travel_time": "Not specified",
+    "description": "Closest major railhead to Amboli Ghat",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "manohar-mansantosh-gad": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "35-40 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to the twin forts",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "shiroda-beach": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "25-30 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Shiroda Beach",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "moti-talao": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "10-11 km",
+    "travel_time": "Not specified",
+    "description": "Closest railway station to Moti Talao in Sawantwadi",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "devgad-fort": {
+    "name": "Nandgaon Road Station / Kankavli Station",
+    "distance": "45 km / 52 km",
+    "travel_time": "1 hr 15 min / 1 hr 30 min",
+    "description": "Nearest railway stations to Devgad Fort",
+    "trains": ["Not specified"],
+    "station_code": "NN / KKW"
+  },
+  "vijaydurg-fort": {
+    "name": "Rajapur Road Station / Kankavli Station",
+    "distance": "50 km / 64 km",
+    "travel_time": "1 hr 20 min / 1 hr 45 min",
+    "description": "Nearest railway stations to Vijaydurg Fort",
+    "trains": ["Not specified"],
+    "station_code": "RJP / KKW"
+  },
+  "kunkeshwar-temple": {
+    "name": "Nandgaon Road Station / Kankavli Station",
+    "distance": "42 km / 60 km",
+    "travel_time": "1 hr / 1 hr 30 min",
+    "description": "Nearest railway stations to Kunkeshwar Temple",
+    "trains": ["Not specified"],
+    "station_code": "NN / KKW"
+  },
+  "shri-dev-rameshwar-temple": {
+    "name": "Kankavli Station / Nandgaon Road Station",
+    "distance": "56 km / 48 km",
+    "travel_time": "1 hr 45 min / 1 hr 15 min",
+    "description": "Nearest railway stations to Shri Dev Rameshwar Temple",
+    "trains": ["Not specified"],
+    "station_code": "KKW / NN"
+  },
+  "kondura-beach": {
+    "name": "Kudal Station / Sawantwadi Road Station",
+    "distance": "55 km / 52 km",
+    "travel_time": "1 hr 40 min / 1 hr 30 min",
+    "description": "Nearest railway stations to Kondura Beach",
+    "trains": ["Not specified"],
+    "station_code": "KUDL / SWV"
+  },
+  "vengurla-lighthouse": {
+    "name": "Kudal Station / Sawantwadi Road Station",
+    "distance": "52 km / 50 km",
+    "travel_time": "1 hr 30 min / 1 hr 25 min",
+    "description": "Nearest railway stations to Vengurla Lighthouse",
+    "trains": ["Not specified"],
+    "station_code": "KUDL / SWV"
+  },
+  "redi-ganpati-temple": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "23-37 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Redi Ganpati Temple",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "vetoba-temple": {
+    "name": "Sawantwadi Road Railway Station",
+    "distance": "23-37 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Vetoba Temple",
+    "trains": ["Not specified"],
+    "station_code": "SWV"
+  },
+  "thakarwadi-tribal-museum": {
+    "name": "Kudal Railway Station",
+    "distance": "4.5 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Thakarwadi Tribal Museum",
+    "trains": ["Not specified"],
+    "station_code": "KUDL"
+  },
+  "dreamland-garden": {
+    "name": "Kudal Railway Station",
+    "distance": "8 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Dreamland Garden",
+    "trains": ["Not specified"],
+    "station_code": "KUDL"
+  },
+  "pat-lake": {
+    "name": "Kudal Railway Station",
+    "distance": "3.5 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Pat Lake",
+    "trains": ["Not specified"],
+    "station_code": "KUDL"
+  },
+  "shree-datta-mandir-mangaon": {
+    "name": "Kudal Railway Station",
+    "distance": "4 km",
+    "travel_time": "Not specified",
+    "description": "Nearest railway station to Shree Datta Mandir",
+    "trains": ["Not specified"],
+    "station_code": "KUDL"
+  }
+}

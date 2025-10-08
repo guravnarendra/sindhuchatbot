@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sindhudurg Travel Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .chat-bubble {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .pulse-ring {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(0.8); opacity: 1; }
+            70% { transform: scale(1.2); opacity: 0; }
+            100% { transform: scale(0.8); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <div class="container mx-auto px-4 py-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                    Discover Sindhudurg
+                </h1>
+                <p class="text-xl text-blue-100 max-w-2xl mx-auto mb-6">
+                    Explore pristine beaches, historic forts, and rich culture of Maharashtra's coastal paradise
+                </p>
+                <button onclick="openChat()" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors duration-300 shadow-lg">
+                    <i class="fas fa-robot mr-2"></i>
+                    Start Chat with Travel Guide
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Features Grid -->
+        <div class="grid md:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-umbrella-beach text-2xl text-blue-500"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Pristine Beaches</h3>
+                <p class="text-gray-600">Crystal clear waters, golden sands, and thrilling water sports</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-fort-awesome text-2xl text-amber-500"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Historic Forts</h3>
+                <p class="text-gray-600">Magnificent sea forts showcasing Maratha naval supremacy</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center card-hover border border-gray-100">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-water text-2xl text-green-500"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-800">Backwaters</h3>
+                <p class="text-gray-600">Serene waterways perfect for boating and relaxation</p>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="bg-white rounded-xl shadow-lg p-8 mb-12 border border-gray-100">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-blue-600">15+</div>
+                    <div class="text-gray-600 font-medium">Destinations</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-green-600">50+</div>
+                    <div class="text-gray-600 font-medium">Hotels & Resorts</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-amber-600">4</div>
+                    <div class="text-gray-600 font-medium">Railway Stations</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-purple-600">24/7</div>
+                    <div class="text-gray-600 font-medium">Travel Support</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-8 text-white">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">Ready to Explore Sindhudurg?</h2>
+                <p class="text-blue-100 mb-6 max-w-md mx-auto">Get personalized travel recommendations, hotel bookings, and transportation guidance</p>
+                <button onclick="openChat()" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors duration-300 shadow-lg">
+                    <i class="fas fa-comments mr-2"></i>
+                    Chat with Travel Assistant
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Sindhudurg Travel Guide. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <div class="relative">
+            <div class="absolute -inset-2 bg-blue-500 rounded-full opacity-20 pulse-ring"></div>
+            <button onclick="openChat()" class="bg-blue-600 hover:bg-blue-700 text-white rounded-full w-16 h-16 shadow-xl transition-all duration-300 flex items-center justify-center chat-bubble relative">
+                <i class="fas fa-robot text-2xl"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function openChat() {
+            window.open('/chat', '_blank', 'width=400,height=600');
+        }
+    </script>
+</body>
+</html>

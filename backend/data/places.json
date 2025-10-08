@@ -1,0 +1,287 @@
+[
+  {
+    "id": "sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "category": "historical",
+    "teaser": "Magnificent sea fort built by Chhatrapati Shivaji Maharaj",
+    "description": "Sindhudurg Fort is a historic sea fort located on a rocky island near Malvan. Built between 1664-1667 by Chhatrapati Shivaji Maharaj, this architectural marvel stands as a testament to Maratha naval power. The fort covers approximately 48 acres and has massive walls that are 30 feet high and 12 feet thick.",
+    "thumbnail": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=400&h=300&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=600&h=400&fit=crop"
+    ],
+    "nearby_attractions": ["tarkarli-beach", "malvan-beach"],
+    "best_time": "October to March",
+    "entry_fee": "₹50 per person"
+  },
+  {
+    "id": "tarkarli-beach",
+    "name": "Tarkarli Beach",
+    "category": "beaches",
+    "teaser": "Crystal clear waters perfect for water sports",
+    "description": "Tarkarli Beach is one of the most pristine beaches in Maharashtra, known for its crystal-clear blue waters and white sandy shores. Perfect for swimming, snorkeling, scuba diving, and other water sports. The beach is famous for its long coastline and beautiful sunsets.",
+    "thumbnail": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop"
+    ],
+    "nearby_attractions": ["sindhudurg-fort", "karli-backwaters"],
+    "best_time": "November to February",
+    "water_sports": ["Snorkeling", "Scuba Diving", "Banana Ride"]
+  },
+  {
+    "id": "malvan-beach",
+    "name": "Malvan Beach",
+    "category": "beaches",
+    "teaser": "Famous for fresh seafood and traditional cuisine",
+    "description": "Malvan Beach serves as the gateway to Sindhudurg Fort and offers a perfect blend of natural beauty and cultural experiences. Known for its delicious Malvani cuisine and water sports activities.",
+    "thumbnail": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=400&h=300&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&h=400&fit=crop"
+    ],
+    "nearby_attractions": ["sindhudurg-fort"],
+    "best_time": "Throughout the year",
+    "specialty": "Malvani Seafood"
+  },
+  {
+    "id": "karli-backwaters",
+    "name": "Karli Backwaters",
+    "category": "tourist",
+    "teaser": "Serene backwaters perfect for boating",
+    "description": "The Karli Backwaters offer a peaceful retreat with calm waters surrounded by lush greenery. Perfect for boating, kayaking, and enjoying the tranquil natural beauty.",
+    "thumbnail": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop",
+    "images": [
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=400&fit=crop"
+    ],
+    "nearby_attractions": ["tarkarli-beach"],
+    "best_time": "October to May"
+  },
+  {
+    "id": "amboli-ghat",
+    "name": "Amboli Ghat",
+    "category": "hill-station",
+    "teaser": "Scenic hill-station and mountain pass in the Western Ghats known as the 'Cherrapunji of Maharashtra'",
+    "description": "Amboli Ghat is a scenic hill-station and mountain pass located in the Sahyadri (Western Ghats) in Sindhudurg district, about 690 m above sea level, serving as the last elevated terrain before the Konkan coastal plains. It's well known for very heavy rainfall, lush evergreen and semi-evergreen forests, and steep gorges leading to many waterfalls, especially in the monsoon. The biodiversity is rich with over 35 species of mammals, 200+ bird species, 150+ butterflies, and numerous reptiles & amphibians.",
+    "thumbnail": "https://example.com/amboli-ghat-thumbnail.jpg",
+    "images": [
+      "https://example.com/amboli-ghat-1.jpg"
+    ],
+    "nearby_attractions": ["manohar-mansantosh-gad"],
+    "best_time": "June to September (Monsoon)",
+    "specialty": "Waterfalls and Biodiversity"
+  },
+  {
+    "id": "manohar-mansantosh-gad",
+    "name": "Manohar Mansantosh Gad",
+    "category": "historical",
+    "teaser": "Twin hill forts with Maratha history and panoramic views of Amboli Ghat",
+    "description": "Manohar–Mansantosh Gad are twin hill forts located near Shivapur village in Sawantwadi taluka, Sindhudurg district. Built during the Maratha period, they were used by Chhatrapati Shivaji Maharaj, who stayed there for about 34 days in 1667. The forts later became significant during anti-British uprisings in the 19th century. Situated around 2,000–2,200 feet above sea level, the forts offer panoramic views of the Amboli Ghat and surrounding forests.",
+    "thumbnail": "https://example.com/manohar-fort-thumbnail.jpg",
+    "images": [
+      "https://example.com/manohar-fort-1.jpg"
+    ],
+    "nearby_attractions": ["amboli-ghat"],
+    "best_time": "October to February",
+    "trek_difficulty": "Moderate"
+  },
+  {
+    "id": "shiroda-beach",
+    "name": "Shiroda Beach",
+    "category": "beaches",
+    "teaser": "Serene coastal spot with white sand and calm waters, less crowded and peaceful",
+    "description": "Shiroda Beach is a serene coastal spot located in Shiroda village, Vengurla taluka, Sindhudurg district, Maharashtra, about 33 km from Sawantwadi. It is famous for its long stretches of white/silver sand, calm waters, coconut and casuarina groves, and tranquil rural setting. The beach is relatively less crowded, making it ideal for peaceful walks, sunrise and sunset views, and photography. Shiroda has historical and cultural significance, having local salt pans linked to the Salt Satyagraha movement.",
+    "thumbnail": "https://example.com/shiroda-beach-thumbnail.jpg",
+    "images": [
+      "https://example.com/shiroda-beach-1.jpg"
+    ],
+    "nearby_attractions": ["moti-talao"],
+    "best_time": "October to May",
+    "specialty": "White Sand and Coconut Groves"
+  },
+  {
+    "id": "moti-talao",
+    "name": "Moti Talao",
+    "category": "tourist",
+    "teaser": "Historic Pearl Lake in front of Sawantwadi Palace with tranquil waters and scenic views",
+    "description": "Moti Talao (Pearl Lake) is a scenic lake located in central Sawantwadi, Maharashtra, in front of the historic Sawantwadi Palace. Built in 1874, it is named 'Moti Talao' because the royal family traditionally rewarded workers with pearls during its construction. The lake is a popular local landmark and tourist spot, known for its tranquil waters, lush surroundings, and picturesque views, especially during early mornings and evenings. Visitors can enjoy leisurely boat rides and photography.",
+    "thumbnail": "https://example.com/moti-talao-thumbnail.jpg",
+    "images": [
+      "https://example.com/moti-talao-1.jpg"
+    ],
+    "nearby_attractions": ["shiroda-beach"],
+    "best_time": "October to February",
+    "specialty": "Boat Rides and Historical Significance"
+  },
+  [
+  {
+    "id": "devgad-fort",
+    "name": "Devgad Fort",
+    "category": "historical",
+    "teaser": "17th century sea fort built by Maratha Navy Admiral Dattajirao Angre on a cliff surrounded by sea",
+    "description": "Devgad Fort, also known as Janjira Devgad, was constructed in 1729 by Kanhoji Angre's son Dattajirao Angre, the Admiral of the Maratha Navy. The fort played a key role in safeguarding the Malvan–Ratnagiri coastline from Portuguese and British invasions. Located on a cliff surrounded by sea on three sides, it offers breathtaking views of the Arabian Sea and features a lighthouse, old bastions, and ancient water storage tanks.",
+    "thumbnail": "https://example.com/devgad-fort-thumbnail.jpg",
+    "images": [
+      "https://example.com/devgad-fort-1.jpg"
+    ],
+    "nearby_attractions": ["vijaydurg-fort", "kunkeshwar-temple"],
+    "best_time": "October to March",
+    "specialty": "Sunset Views and Maratha Architecture"
+  },
+  {
+    "id": "vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "category": "historical",
+    "teaser": "One of the oldest forts on Konkan coast, known as the 'Gibraltar of the East' with hidden underwater entrance",
+    "description": "Vijaydurg Fort was built around 1195 AD by Raja Bhoj II of the Shilahar dynasty and captured by Chhatrapati Shivaji Maharaj in 1653, who renamed it 'Vijaydurg' meaning Fort of Victory. It became the main base of the Maratha Navy led by Kanhoji Angre. Often called the 'Gibraltar of the East' due to its strong defense walls, it features a hidden underwater entrance that protected the fort from sea attacks and offers views of the Vijaydurg creek and remnants of Maratha naval docks.",
+    "thumbnail": "https://example.com/vijaydurg-fort-thumbnail.jpg",
+    "images": [
+      "https://example.com/vijaydurg-fort-1.jpg"
+    ],
+    "nearby_attractions": ["devgad-fort"],
+    "best_time": "October to March",
+    "specialty": "Maratha Naval History and Hidden Architecture"
+  },
+  {
+    "id": "kunkeshwar-temple",
+    "name": "Kunkeshwar Temple & Beach",
+    "category": "religious",
+    "teaser": "11th century seaside Shiva temple known as 'Konkan's Kashi' with adjacent peaceful beach",
+    "description": "The Kunkeshwar Temple, dedicated to Lord Shiva, was built in the 11th century. According to legend, an Arab trader who survived a violent sea storm built the temple as gratitude to Lord Shiva. The temple stands on the seashore, earning it the nickname 'Konkan's Kashi.' The temple's white stone architecture and seaside view make it extremely photogenic, and the adjacent Kunkeshwar Beach is clean and peaceful — ideal for evening walks. The annual Mahashivratri Festival draws thousands of devotees.",
+    "thumbnail": "https://example.com/kunkeshwar-temple-thumbnail.jpg",
+    "images": [
+      "https://example.com/kunkeshwar-temple-1.jpg"
+    ],
+    "nearby_attractions": ["devgad-fort", "shri-dev-rameshwar-temple"],
+    "best_time": "October to May",
+    "specialty": "Seaside Temple and Annual Festivals"
+  },
+  {
+    "id": "shri-dev-rameshwar-temple",
+    "name": "Shri Dev Rameshwar Temple",
+    "category": "religious",
+    "teaser": "16th century Shiva temple with unique rock-cut pathway and 100 kg silver idol",
+    "description": "This ancient temple, built in the 16th century, is dedicated to Lord Shiva and features a silver idol of 100 kg. The temple is famous for its rock-cut pathway — carved 50 feet deep into solid rock. It is an important religious site for the locals of Devgad taluka. The temple features unique rock-carved approach path and old-style Konkani architecture, set in a serene environment surrounded by coconut trees and hills. The temple festival during Mahashivratri is vibrant with rituals and local fairs.",
+    "thumbnail": "https://example.com/rameshwar-temple-thumbnail.jpg",
+    "images": [
+      "https://example.com/rameshwar-temple-1.jpg"
+    ],
+    "nearby_attractions": ["devgad-fort", "kunkeshwar-temple"],
+    "best_time": "October to March",
+    "specialty": "Rock-cut Architecture and Silver Idol"
+  }
+],
+[
+  {
+    "id": "kondura-beach",
+    "name": "Kondura Beach",
+    "category": "beaches",
+    "teaser": "Hidden treasure of Sindhudurg coastline featured in Shyam Benegal's film 'Kondura'",
+    "description": "Kondura Beach is one of the hidden treasures of the Sindhudurg coastline, located near Kalavi village in Vengurla Taluka. The beach got its name from the small Kondura village nearby and is surrounded by hills, coconut trees, and black rock formations. It gained recognition after the 1978 Hindi film 'Kondura' directed by Shyam Benegal, based on the Marathi novel Aarti Prabhu by Mohan Rakesh Khanolkar. A small Shiva temple near the shore adds to the cultural and spiritual value of this place, which locals consider peaceful and sacred.",
+    "thumbnail": "https://example.com/kondura-beach-thumbnail.jpg",
+    "images": [
+      "https://example.com/kondura-beach-1.jpg"
+    ],
+    "nearby_attractions": ["vengurla-lighthouse"],
+    "best_time": "October to March",
+    "specialty": "Film Location and Spiritual Atmosphere"
+  },
+  {
+    "id": "vengurla-lighthouse",
+    "name": "Vengurla Lighthouse",
+    "category": "tourist",
+    "teaser": "Historic British-era lighthouse on Uday Durg Hill with panoramic sea views",
+    "description": "The Vengurla Lighthouse, also known as the Vengurla Rocks Light, stands proudly on a hill called Uday Durg Hill, about 10 km south of Vengurla town in Sindhudurg district. It was first built by the British in 1869 to guide ships safely through the Arabian Sea — this region was once a busy maritime route between Goa and Mumbai. The lighthouse was upgraded several times and now helps vessels navigate around the Vengurla Rocks. From the top of the tower, visitors can enjoy a panoramic view of the Arabian Sea, the Sagareshwar coastline, and the lush green Vengurla town below.",
+    "thumbnail": "https://example.com/vengurla-lighthouse-thumbnail.jpg",
+    "images": [
+      "https://example.com/vengurla-lighthouse-1.jpg"
+    ],
+    "nearby_attractions": ["kondura-beach", "vetoba-temple"],
+    "best_time": "October to March",
+    "specialty": "Panoramic Sea Views and Historic Architecture"
+  },
+  {
+    "id": "redi-ganpati-temple",
+    "name": "Redi Ganpati Temple",
+    "category": "religious",
+    "teaser": "Miraculous Ganesha temple with self-manifested dwibhuja idol discovered in iron ore mines",
+    "description": "The Redi Ganpati Temple, located in the village of Redi, approximately 30 km from Vengurla, is renowned for its miraculous origin. In 1976, a local truck driver, Sadanand Nagesh Kambli, had a divine dream in which Lord Ganesha instructed him to dig at a specific spot near the seashore. Upon following the dream, a 6x4 ft idol of Lord Ganesha was unearthed from the iron ore mines near Rewati port. This idol is unique as it is Dwibhuja (two-armed), unlike the typical Chaturbhuja (four-armed) idols. The temple was constructed at this site, and the deity is believed to be self-manifested, attracting numerous devotees seeking blessings and fulfillment of wishes.",
+    "thumbnail": "https://example.com/redi-ganpati-thumbnail.jpg",
+    "images": [
+      "https://example.com/redi-ganpati-1.jpg"
+    ],
+    "nearby_attractions": ["vetoba-temple"],
+    "best_time": "October to March",
+    "specialty": "Self-manifested Ganesha Idol and Miraculous Origin"
+  },
+  {
+    "id": "vetoba-temple",
+    "name": "Shri Dev Vetoba Temple",
+    "category": "religious",
+    "teaser": "17th century temple established by Nath Panthi saint with idols of Vetoba and Devi Sateri",
+    "description": "The Shri Dev Vetoba Temple, located in Aravali village of Vengurla taluka, Sindhudurg district, is a significant place of worship for the local community. The temple was established in the early 17th century by Shri Bhummaiyya, a Nath Panthi saint, who migrated from Goa during Portuguese rule to escape forced conversions. He installed the idols of Vetoba and Devi Sateri, which were originally found in the dense hills of the region. Vetoba is revered as the village deity (Gaondev) of Aravali. Devotees believe that Vetoba acts as a protector and guardian, fulfilling wishes and providing guidance during times of crisis. The temple has become a prominent pilgrimage center, attracting thousands of devotees during major annual festivals.",
+    "thumbnail": "https://example.com/vetoba-temple-thumbnail.jpg",
+    "images": [
+      "https://example.com/vetoba-temple-1.jpg"
+    ],
+    "nearby_attractions": ["redi-ganpati-temple", "vengurla-lighthouse"],
+    "best_time": "October to March",
+    "specialty": "Village Deity Worship and Ancient Traditions"
+  }
+],
+[
+  {
+    "id": "thakarwadi-tribal-museum",
+    "name": "Thakarwadi Tribal Museum / Puppet Museum",
+    "category": "cultural",
+    "teaser": "Cultural museum exploring the heritage of Thakar community with traditional puppetry displays",
+    "description": "Thakarwadi Tribal Museum, located in Kudal, Maharashtra, explores the rich cultural heritage of the Thakar community and other tribal groups in the region. The museum features a variety of artifacts, traditional crafts, and informative displays that highlight the lifestyle, customs, and history of tribal peoples. One of its notable attractions is a puppet museum, showcasing intricate puppetry that reflects local traditions and storytelling techniques. This culturally immersive experience provides visitors with insights into the vibrant tribal cultures of Maharashtra.",
+    "thumbnail": "https://example.com/thakarwadi-museum-thumbnail.jpg",
+    "images": [
+      "https://example.com/thakarwadi-museum-1.jpg"
+    ],
+    "nearby_attractions": ["dreamland-garden", "pat-lake"],
+    "best_time": "Throughout the year",
+    "specialty": "Tribal Artifacts and Puppetry"
+  },
+  {
+    "id": "dreamland-garden",
+    "name": "Dreamland Garden",
+    "category": "recreational",
+    "teaser": "Premier family entertainment hub with water park, gardens, and resort facilities",
+    "description": "Dreamland Garden, located in the village of Pinguli in Kudal, was established as a premier recreational destination for both locals and tourists. It was developed to be an all-in-one entertainment hub, combining a water park, landscaped gardens, and a resort. The vision was to create a complete family-friendly spot in the heart of the Konkan region, offering a refreshing escape with modern amenities like water slides, boating, and comfortable lodging. Over the years, it has become a landmark in Kudal, known for day-long picnics and weekend stays.",
+    "thumbnail": "https://example.com/dreamland-garden-thumbnail.jpg",
+    "images": [
+      "https://example.com/dreamland-garden-1.jpg"
+    ],
+    "nearby_attractions": ["thakarwadi-tribal-museum", "pat-lake"],
+    "best_time": "Throughout the year",
+    "specialty": "Water Park and Family Entertainment"
+  },
+  {
+    "id": "pat-lake",
+    "name": "Pat Lake (Pat Talav)",
+    "category": "nature",
+    "teaser": "Important Bird and Biodiversity Area with rich wetland ecosystem and migratory birds",
+    "description": "Pat Lake is a natural, shallow freshwater lake located in the Pat village of Kudal. Historically, it has been a vital wetland ecosystem for the region. Its significance grew immensely as it was identified as a rich biodiversity hotspot. Due to the vast number of resident and migratory bird species it hosts, it has been recognized by conservationists and ornithologists as an Important Bird and Biodiversity Area (IBA). The lake's history is less about human construction and more about its long-standing ecological role as a critical habitat and a paradise for birdwatchers in the Konkan region.",
+    "thumbnail": "https://example.com/pat-lake-thumbnail.jpg",
+    "images": [
+      "https://example.com/pat-lake-1.jpg"
+    ],
+    "nearby_attractions": ["thakarwadi-tribal-museum", "dreamland-garden"],
+    "best_time": "October to March",
+    "specialty": "Bird Watching and Biodiversity"
+  },
+  {
+    "id": "shree-datta-mandir-mangaon",
+    "name": "Shree Datta Mandir, Mangaon",
+    "category": "religious",
+    "teaser": "Sacred birthplace and meditation site of saint Shri Vasudevanand Saraswati Swami Maharaj",
+    "description": "The history of Mangaon is intrinsically linked to the life of the great saint, Shri Vasudevanand Saraswati Swami Maharaj, who is revered as an incarnation of Lord Dattatreya. Mangaon is his birthplace and also his Tapobhumi—the sacred place where he performed intense spiritual practices and penance. His presence transformed this small village into a major pilgrimage site (Teerth Kshetra) for followers of the Datta Sampradaya (tradition). The temple was established to honor him and Lord Dattatreya, preserving the spiritual sanctity of the location where he lived and meditated. It stands today as a testament to his life and teachings, drawing countless devotees seeking spiritual solace and blessings.",
+    "thumbnail": "https://example.com/datta-mandir-thumbnail.jpg",
+    "images": [
+      "https://example.com/datta-mandir-1.jpg"
+    ],
+    "nearby_attractions": ["pat-lake"],
+    "best_time": "Throughout the year",
+    "specialty": "Datta Sampradaya Pilgrimage Site"
+  }
+]
+]

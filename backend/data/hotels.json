@@ -1,0 +1,500 @@
+{
+  "sindhudurg-fort": [
+    {
+      "name": "Sea Fort Resort",
+      "distance": "0.5 km",
+      "price_range": "₹3,000 - ₹5,000",
+      "rating": "4.2",
+      "reviews": "156",
+      "description": "Beachfront resort with traditional Konkani architecture and modern amenities",
+      "amenities": ["WiFi", "AC", "Restaurant", "Beach View"],
+      "contact": "+91-XXXXXX-XXXX"
+    },
+    {
+      "name": "Malvan Heritage Hotel",
+      "distance": "1.2 km",
+      "price_range": "₹2,500 - ₹4,000",
+      "rating": "4.0",
+      "reviews": "89",
+      "description": "Charming heritage property showcasing local culture and cuisine",
+      "amenities": ["WiFi", "AC", "Swimming Pool", "Spa"],
+      "contact": "+91-XXXXXX-XXXX"
+    }
+  ],
+  "tarkarli-beach": [
+    {
+      "name": "Tarkarli Beach Resort",
+      "distance": "0.1 km",
+      "price_range": "₹4,000 - ₹7,000",
+      "rating": "4.5",
+      "reviews": "234",
+      "description": "Luxury beachfront resort with water sports facilities and spa services",
+      "amenities": ["WiFi", "AC", "Beach Access", "Water Sports", "Spa"],
+      "contact": "+91-XXXXXX-XXXX"
+    },
+    {
+      "name": "Blue Lagoon Homestay",
+      "distance": "0.3 km",
+      "price_range": "₹1,500 - ₹2,500",
+      "rating": "4.1",
+      "reviews": "67",
+      "description": "Cozy homestay offering authentic Malvani hospitality",
+      "amenities": ["Home-cooked Meals", "Beach View", "Garden"],
+      "contact": "+91-XXXXXX-XXXX"
+    }
+  ],
+  "malvan-beach": [
+    {
+      "name": "Malvan Beach Hotel",
+      "distance": "0.2 km",
+      "price_range": "₹2,000 - ₹3,500",
+      "rating": "4.3",
+      "reviews": "178",
+      "description": "Comfortable stay with easy beach access and seafood restaurant",
+      "amenities": ["WiFi", "AC", "Restaurant", "Beach Access"],
+      "contact": "+91-XXXXXX-XXXX"
+    }
+  ],
+  "amboli-ghat": [
+    {
+      "name": "Stone Wood Hotel Amboli",
+      "distance": "Near Amboli Hiranyakeshi Temple Road",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located on Amboli Hiranyakeshi Temple Road",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Shantidarshan Homestay",
+      "distance": "885 Jakatwadi",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Cozy homestay in Jakatwadi area",
+      "amenities": ["Homestay"],
+      "contact": "Not available"
+    }
+  ],
+  "manohar-mansantosh-gad": [
+    {
+      "name": "Hotel Madhuban",
+      "distance": "Azra Phata, Nangartaswadi",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located at Azra Phata near Sawantwadi",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "JRD Restaurant & Bar",
+      "distance": "Near ST Stand, Vengurla Belgaum Road, Amboli",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant and bar on Vengurla Belgaum Road",
+      "amenities": ["Restaurant", "Bar"],
+      "contact": "Not available"
+    }
+  ],
+  "shiroda-beach": [
+    {
+      "name": "Hotel Ruchi Deluxe",
+      "distance": "Near Vitthal Mandir, Main Road, Sawantwadi",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located near Vitthal Mandir on Main Road",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Satkar Hotel",
+      "distance": "Redi Bypass, Shiroda Bypass Road",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located on Shiroda Bypass Road",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ],
+  "moti-talao": [
+    {
+      "name": "Sawantwadi Palace Boutique Art Hotel",
+      "distance": "E-1, The palace, Khaskilwada",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Boutique art hotel located in the historic Sawantwadi Palace",
+      "amenities": ["Heritage Stay", "Art", "Lake View"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Aaba's Gomantak",
+      "distance": "Sawantwadi Road",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located on Sawantwadi Road",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ],
+  "devgad-fort": [
+    {
+      "name": "Hotel Diamond",
+      "distance": "Near Devgad Beach",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located in Devgad town close to the beach",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sanika Lunch Home",
+      "distance": "Behind Devgad bus stand",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Modest restaurant serving seafood and vegetarian cuisine",
+      "amenities": ["Restaurant", "Seafood", "Vegetarian"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Aroma",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant in Devgad town",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Dilkhush",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant in Devgad town",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    }
+  ],
+  "vijaydurg-fort": [
+    {
+      "name": "Hotel Mayuri",
+      "distance": "Near Vijaydurg Fort",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located near Vijaydurg Fort",
+      "amenities": ["Accommodation", "Restaurant"],
+      "contact": "Not available"
+    }
+  ],
+  "kunkeshwar-temple": [
+    {
+      "name": "Sanika Lunch Home",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant serving seafood and local Konkani/Malvani cuisine",
+      "amenities": ["Restaurant", "Seafood", "Local Cuisine"],
+      "contact": "Not available"
+    },
+    {
+      "name": "One Bite Devgad",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Local eatery in Devgad",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Swad",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant in Devgad town",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    }
+  ],
+  "shri-dev-rameshwar-temple": [
+    {
+      "name": "Sanika Lunch Home",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant in Devgad town",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Aroma",
+      "distance": "Devgad town",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Restaurant in Devgad town",
+      "amenities": ["Restaurant"],
+      "contact": "Not available"
+    }
+  ],
+  "kondura-beach": [
+    {
+      "name": "Woods Resort Kondura Beach",
+      "distance": "Near Kondura Beach",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Peaceful eco-stay near the beach with basic amenities",
+      "amenities": ["Eco-stay", "Beach Access"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sagar Sarita Beach Resort",
+      "distance": "10 km from Kondura Beach",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Seaside resort with cottages and Malvani cuisine",
+      "amenities": ["Cottages", "Restaurant", "Beach View"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Anant Krupa Holiday Home",
+      "distance": "12 km from Kondura Beach",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Budget-friendly homestay with homely food",
+      "amenities": ["Homestay", "Home-cooked Meals"],
+      "contact": "Not available"
+    },
+    {
+      "name": "MTDC Resort Vengurla",
+      "distance": "11 km from Kondura Beach",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Government-run resort with clean rooms and sea view",
+      "amenities": ["Sea View", "Government-run"],
+      "contact": "Not available"
+    }
+  ],
+  "vengurla-lighthouse": [
+    {
+      "name": "MTDC Resort Vengurla",
+      "distance": "3-4 km from lighthouse",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Sea-facing cottages managed by Maharashtra Tourism",
+      "amenities": ["Sea-facing", "Cottages"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sagar Sarita Beach Resort",
+      "distance": "3 km from lighthouse",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Premium stay option near Sagareshwar Beach",
+      "amenities": ["Premium Stay", "Beach Access"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Woods Resort Vengurla",
+      "distance": "Near lighthouse area",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Cozy cottages surrounded by coconut groves",
+      "amenities": ["Cottages", "Garden"],
+      "contact": "Not available"
+    }
+  ],
+  "redi-ganpati-temple": [
+    {
+      "name": "MTDC Resort Vengurla",
+      "distance": "30 km from temple",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Comfortable stay options in Vengurla",
+      "amenities": ["Comfortable Stay"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sagar Sarita Beach Resort",
+      "distance": "30 km from temple",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Resort near Sagareshwar Beach",
+      "amenities": ["Beach Resort"],
+      "contact": "Not available"
+    }
+  ],
+  "vetoba-temple": [
+    {
+      "name": "Kay's By The Sea",
+      "distance": "4 km from temple",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Comfortable stay options near Paradise Beach",
+      "amenities": ["Beach Access", "Comfortable Stay"],
+      "contact": "Not available"
+    },
+    {
+      "name": "MTDC Resort Vengurla",
+      "distance": "30 km from temple",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Sea-facing cottages managed by Maharashtra Tourism",
+      "amenities": ["Sea-facing", "Cottages"],
+      "contact": "Not available"
+    }
+  ],
+  "thakarwadi-tribal-museum": [
+    {
+      "name": "Hotel Lemongrass",
+      "distance": "250 m",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located near Thakarwadi Tribal Museum",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sahyadri Homestay",
+      "distance": "300 m",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Homestay near the tribal museum",
+      "amenities": ["Homestay"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Sumee Inn",
+      "distance": "450 m",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Inn located close to Thakarwadi Museum",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ],
+  "dreamland-garden": [
+    {
+      "name": "The Mango Villa",
+      "distance": "2.5 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Villa accommodation near Dreamland Garden",
+      "amenities": ["Villa Stay"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Konkanesta",
+      "distance": "3 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Accommodation near Dreamland Garden",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Lemon Grass",
+      "distance": "7 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel in Kudal town near Dreamland Garden",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ],
+  "pat-lake": [
+    {
+      "name": "Hotel Pandurang NX",
+      "distance": "2.5 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel located near Pat Lake",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Lemon Grass",
+      "distance": "3 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel in Kudal town near Pat Lake",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Coconut",
+      "distance": "3.5 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel accommodation near Pat Lake",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ],
+  "shree-datta-mandir-mangaon": [
+    {
+      "name": "Bhakta Niwas (Temple Guesthouse)",
+      "distance": "At temple premises",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Pilgrim's guesthouse run by temple trust offering basic accommodation",
+      "amenities": ["Pilgrim Accommodation", "Basic Amenities"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Pandurang NX",
+      "distance": "2 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel near Shree Datta Mandir",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    },
+    {
+      "name": "Hotel Coconut",
+      "distance": "2.5 km",
+      "price_range": "Not specified",
+      "rating": "Not rated",
+      "reviews": "Not available",
+      "description": "Hotel accommodation near the temple",
+      "amenities": ["Accommodation"],
+      "contact": "Not available"
+    }
+  ]
+}
